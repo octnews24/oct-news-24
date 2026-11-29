@@ -1,6 +1,6 @@
 self.options = {
     "domain": "3nbf4.com",
-    "zoneId": 12381436
+    "zoneId": 12381547
 }
 
 self.lary = ""
